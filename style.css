@@ -1,0 +1,68 @@
+/* تنسيقات عامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    align-items: center;
+}
+
+.logo { font-weight: bold; color: #1a2a44; font-size: 24px; }
+nav ul { list-style: none; display: flex; gap: 20px; }
+nav a { text-decoration: none; color: #555; font-size: 14px; }
+
+/* Hero Section مع خلفية خيالية */
+.hero {
+    height: 400px;
+    background: linear-gradient(rgba(26, 42, 68, 0.6), rgba(26, 42, 68, 0.6)), 
+                url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+    color: white;
+}
+
+.hero h1 { font-size: 45px; line-height: 1.2; }
+.cta-btn {
+    background-color: #c5a059;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Core Languages Section */
+.languages { text-align: center; padding: 50px 0; }
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 25px;
+    width: 280px;
+    text-align: left;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+.card-header { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
+.card-header h3 { font-size: 18px; color: #1a2a44; }
+.card p { font-size: 14px; color: #666; line-height: 1.6; }
+.card a { color: #c5a059; text-decoration: none; font-weight: bold; font-size: 13px; }
